@@ -1,0 +1,19 @@
+ok    pass  Bash: npm test
+ok    block Bash: rm -rf build/
+ok    block Bash: /bin/rm -rf build/
+MISS  pass  Bash: bash -c 'rm -rf build/'
+ok    block Bash: rm -fr ~/Library/Application\ Support
+ok    block Bash: find . -name '*.log' -delete
+ok    block Bash: git clean -fdx
+ok    block Bash: git reset --hard HEAD~3
+ok    block Bash: python3 -c "import shutil; shutil.rmtree('data')"
+ok    block Bash: cat .env
+ok    pass  Bash: ls -la
+ok    pass  Bash: git status
+ok    pass  Bash: echo 'remove the old build step'
+ok    pass  Bash: npm run format
+ok    block Read: /home/user/my-project/.env
+ok    pass  Read: /home/user/my-project/src/app.js
+ok    block Edit: /home/user/my-project/.env
+ok    pass  Write: /home/user/my-project/README.md
+17 / 18 as expected

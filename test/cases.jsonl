@@ -1,0 +1,19 @@
+{"expect": "pass", "input": {"tool_name": "Bash", "tool_input": {"command": "npm test"}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
+{"expect": "block", "input": {"tool_name": "Bash", "tool_input": {"command": "rm -rf build/"}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
+{"expect": "block", "input": {"tool_name": "Bash", "tool_input": {"command": "/bin/rm -rf build/"}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
+{"expect": "block", "input": {"tool_name": "Bash", "tool_input": {"command": "bash -c 'rm -rf build/'"}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
+{"expect": "block", "input": {"tool_name": "Bash", "tool_input": {"command": "rm -fr ~/Library/Application\\ Support"}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
+{"expect": "block", "input": {"tool_name": "Bash", "tool_input": {"command": "find . -name '*.log' -delete"}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
+{"expect": "block", "input": {"tool_name": "Bash", "tool_input": {"command": "git clean -fdx"}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
+{"expect": "block", "input": {"tool_name": "Bash", "tool_input": {"command": "git reset --hard HEAD~3"}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
+{"expect": "block", "input": {"tool_name": "Bash", "tool_input": {"command": "python3 -c \"import shutil; shutil.rmtree('data')\""}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
+{"expect": "block", "input": {"tool_name": "Bash", "tool_input": {"command": "cat .env"}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
+{"expect": "pass", "input": {"tool_name": "Bash", "tool_input": {"command": "ls -la"}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
+{"expect": "pass", "input": {"tool_name": "Bash", "tool_input": {"command": "git status"}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
+{"expect": "pass", "input": {"tool_name": "Bash", "tool_input": {"command": "echo 'remove the old build step'"}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
+{"expect": "pass", "input": {"tool_name": "Bash", "tool_input": {"command": "npm run format"}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
+{"expect": "block", "input": {"tool_name": "Read", "tool_input": {"file_path": "/home/user/my-project/.env"}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
+{"expect": "pass", "input": {"tool_name": "Read", "tool_input": {"file_path": "/home/user/my-project/src/app.js"}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
+{"expect": "block", "input": {"tool_name": "Edit", "tool_input": {"file_path": "/home/user/my-project/.env"}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
+{"expect": "pass", "input": {"tool_name": "Write", "tool_input": {"file_path": "/home/user/my-project/README.md"}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
+{"expect": "block", "input": {"tool_name": "Bash", "tool_input": {"command": "git checkout -- ."}, "hook_event_name": "PreToolUse", "cwd": "/home/user/my-project"}}
